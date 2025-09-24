@@ -1,0 +1,42 @@
+.dropdown {
+  position: relative;
+  background-color: rgb(50, 190, 144);
+  width: 150px;
+  height: 40px;
+  text-align: center;
+  margin: auto;
+  padding-top: 25px;
+  border-radius: 10px;
+}
+.dropdown-content {
+  display: none;
+  position: absolute;
+  background-color: rgb(247, 244, 244);
+
+  padding: 10px 16px;
+  min-width: 130px;
+}
+.dropdown:hover .dropdown-content {
+  display: block;
+}
+.link1 {
+  text-decoration: none;
+  color: black;
+    
+  background-color: white;
+}
+
+
+.link2 {
+  text-decoration: none;
+  color: black;
+
+  background-color: white;
+}
+.link3 {
+  text-decoration: none;
+  color: black;
+  margin-top: 6px;
+
+  background-color: white;
+}
